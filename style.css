@@ -1,0 +1,27 @@
+.document{
+    box-sizing: border-box;
+    background-color:blue;
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+}
+
+.group{
+    text-align: center;
+    justify-content: right;
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    margin-top: 100px;
+}
+
+.class{
+    text-align: center;
+    justify-content: center;
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    margin-top: 100px;
+}
